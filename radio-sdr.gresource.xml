@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/fr/karmicatosaurus/RadioSDR">
+    <file preprocess="xml-stripblanks">fenetre.ui</file>
+    <!-- Chargée automatiquement par Adw.Application (chemin de base de l'application) -->
+    <file>style.css</file>
+  </gresource>
+</gresources>
+
