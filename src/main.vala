@@ -3,7 +3,7 @@
  * Le démodulateur est `rtl_fm` ; l'audio est envoyé vers PipeWire/PulseAudio
  * via `pacat`. Le volume et le vumètre sont gérés dans le programme. */
 
-const string ID_APPLICATION = "fr.karmicatosaurus.RadioSDR";
+const string ID_APPLICATION = "fr.karmicat.RadioSDR";
 
 public class ApplicationRadio: Adw.Application {
     public ApplicationRadio () {

@@ -1,10 +1,11 @@
 {
   "version" : 1,
   "nom" : "radio-sdr",
-  "apercu_visible" : false,
+  "apercu_visible" : true,
   "css_apercu" : ".bandeau {\n    margin-top: 6px;\n    margin-bottom: 6px;\n}\n\n.affichage-frequence { font-feature-settings: \"tnum\";}\n\n.vumetre {\n    margin-left: 24px;\n    margin-right: 24px;\n}",
-  "fichier_actif" : "src/recepteur.vala",
-  "fichiers_ouverts" : [
-    "src/recepteur.vala"
+  "fichier_actif" : "",
+  "fichiers_ouverts" : [],
+  "distants_envoi" : [
+    "origin"
   ]
 }
